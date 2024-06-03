@@ -48,7 +48,7 @@ You should now see after the transaction was created the following below on the 
 
 If we now click the three dots ... it will give us an option to approve the multisig transaction.
 
-<img width="1093" alt="Screenshot 2024-05-25 at 9 54 08 AM" src="https://github.com/Liquid369/ggxnode/assets/45834289/4ccfae1b-8696-4d56-bf09-f36ffbcb7de7">
+<img width="1093" alt="Screenshot 2024-05-25 at 9 54 08 AM" src="https://github.com/Liquid369/ggxnode/assets/45834289/7e980362-fb5d-4117-b979-0fad857b8661">
 
 You should see a window like so above, where you can then select the account to approve with and choose to either "Approve this call hash" or "Deny this call hash", switch between deny and approve and it should highlight then the "Approve" button so that it is now clickable.
 
@@ -58,7 +58,7 @@ We now need to sign and submit it.
 Upon doing so the transaction is then broadcasted and the original creator has to sign with the call data we recorded at the start.
 Once it is signed with the final call data the funds are then transferred.
 
-<img width="1093" alt="Screenshot 2024-05-25 at 9 54 08 AM" src="https://github.com/Liquid369/ggxnode/assets/45834289/7e980362-fb5d-4117-b979-0fad857b8661">
+<img width="966" alt="multisig-tx-auth-first" src="https://github.com/Liquid369/ggxnode/assets/45834289/cfa5638a-5931-4029-a032-388771504907">
 
 In this screenshot is how we would do the final approval. This is the screen to copy the call data to, where it says at the bottom about balance.TransferKeepAlive is a text box that you copy the call data into, once its copied it switches to the balance transfer.
 
