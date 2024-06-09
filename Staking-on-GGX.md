@@ -29,9 +29,9 @@ We will need to go to the the "Developer" tab and choose "Extrinsics"
 We now need to change the "system" extrinsic to "proxy", your page should look like below after entering the "Extrinsics" page.
 <img width="1195" alt="Screenshot 2024-06-03 at 2 30 19 PM" src="https://github.com/Liquid369/ggxnode/assets/45834289/6a71bd40-ea4b-4774-832d-56b21c96aede">
 
-After changing to "proxy" the page should look like so, and the option addProxy should be automatically selected first.
+After changing to "proxy" the page should look like so, and the option addProxy should be automatically selected first. For the Proxy we would want to set the "Any" to "Staking" so it only has these permissions from your stash account.
 
-<img width="1174" alt="validator-add-proxy" src="https://github.com/Liquid369/ggxnode/assets/45834289/d6473cef-d42f-4997-9a08-f1c708d8f9d0">
+<img width="1445" alt="Screenshot 2024-06-09 at 6 58 34 AM" src="https://github.com/Liquid369/ggxnode/assets/45834289/85763ef9-944c-4b19-964e-22b0d744cd64">
 
 The top address chosen should be your "Whatever Stash" as we set earlier, while the "Id AccountId" should be your "Whatever Proxy". Once that is confirmed all good, we now select "Sign and Submit. This creates our proxy address by submitting it on chain.
 
